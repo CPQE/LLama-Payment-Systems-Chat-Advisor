@@ -8,7 +8,7 @@ pub async fn meta_basic_get(api_key: String) -> Result<(), reqwest::Error> {
     let llm_role = "system";
     let llm_content = "Payment Card Systems Expert";
     let user_role = "user";
-    let prompt = "Hi, can you help me find a good dentist in the bay area? I want someone who can help me cavities/crowns, within Los Altos area, also i have dental insurance."; 
+    let prompt = "Hi, I'm a developer at a credit card company. Can you give me an overview of some regulations I need to be aware of when handling customer data?"; 
     let client = reqwest::Client::new();
     let request_body = json!({
         "model": model,
